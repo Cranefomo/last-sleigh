@@ -35,9 +35,11 @@ No download, no install. Works in Chrome, Edge, Firefox and Safari on desktop an
 ## Built with
 
 Made by MiniMax M4 in [MiniMax Code](https://www.minimax.io): the code, the world, the characters and the music. One HTML file, one JS file, Three.js from a CDN, no external models or textures.
+
 ## Author
 
 Made by [@Cranefomo](https://x.com/Cranefomo) on X. Follow for more AI-built tools and games.
+
 ## License
 
-MIT, see [LICENSE](LICENSE).
+CC BY-NC 4.0, free for non-commercial use with credit. See [LICENSE](LICENSE).
